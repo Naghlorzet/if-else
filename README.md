@@ -24,13 +24,13 @@ https://github.com/Naghlorzet/if-else
 ---
 
 📂 Struktur Project
-
+```
 daftar-kelompok/
 │
 ├── if_else.py
 └── README.md
 
----
+```
 
 🐍 Menjalankan Program
 
@@ -62,7 +62,7 @@ masukkan daftar kelompok: .menu
 Masukkan kelompok: IT
 
 Output
-
+```
 ╔════════════════════════╗
 ║      KELOMPOK IT           ║
 ╠════════════════════════╣
@@ -70,8 +70,8 @@ Output
 ║ 💻 Sul                     ║
 ║ 💻 Messi                   ║
 ╚════════════════════════╝
+```
 
----
 
 📚 Daftar Kelompok
 
